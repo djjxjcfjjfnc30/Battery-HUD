@@ -1,0 +1,6 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Battery HUD</string>
+    <string name="widget_description">Displays your current battery percentage.</string>
+</resources>
